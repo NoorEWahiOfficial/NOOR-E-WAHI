@@ -1,0 +1,6 @@
+{
+  "name": "Noor-e-Wahi (নূর-এ-ওহী)",
+  "description": "Comprehensive Islamic knowledge, worship, Holy Quran, Kutub al-Sittah Hadith, prayer times, Qibla, Tasbih, Masail, Dua, and evidence-based AI Q&A platform with Bengali support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

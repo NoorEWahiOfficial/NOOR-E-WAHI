@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Noor-e-Wahi</string>
+    <string name="title_activity_main">Noor-e-Wahi</string>
+    <string name="package_name">com.noorewahi.app</string>
+    <string name="custom_url_scheme">com.noorewahi.app</string>
+</resources>

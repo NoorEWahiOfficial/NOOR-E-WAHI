@@ -1,0 +1,18 @@
+{
+  "name": "Noor-e-Wahi (নূর-এ-ওহী)",
+  "short_name": "Noor-e-Wahi",
+  "description": "Complete Holy Quran, Kutub al-Sittah Hadith, Prayer Times, Qibla, Masail, Duas, Digital Tasbih, and Islamic AI Q&A with Bengali support.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1220",
+  "theme_color": "#1B3B6F",
+  "icons": [
+    {
+      "src": "/src/assets/images/noor_app_icon_1798103635662.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
